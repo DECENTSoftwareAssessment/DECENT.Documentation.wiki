@@ -7,7 +7,7 @@
     *    [[FAMIX Model to Text Mapping | FAMIX-Model-to-Text-Mapping]]
     *    [[DAG Model to Text Mapping | DAG-Model-to-Text-Mapping]]
 *   [[Transformations | Transformations]]
-*   [[Metrics Specifications | Metrics-Specifications]]
+*   [[Characteristics Specifications | Characteristics-Specifications]]
     *    [[Static Analysis | Static-Analysis]]
     *    [[Duplicate Detection | Duplicate-Detection]]
     *    [[Spatial | Spatial]]
