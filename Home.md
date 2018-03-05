@@ -1,0 +1,2 @@
+The instantiation of the DECENT software mining infrastructure is published online as a collection of open source projects. This dedicated project provides an overview of general technical aspects related to the instantiation and further technical information related to the technical specifications and representations of the meta-models, mappings, transformations, and metrics. Where applicable, the individual projects include further technical and usage-related information specific the corresponding project.
+
